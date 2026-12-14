@@ -5,10 +5,12 @@ embed-resources: true
 
 ## Présentation
 
-Court paragraphe de présentation académique ou professionnelle.
+
+Je suis une étudiante de premier cycle en statistiques et sciences des données à l'Université Laval et je m'intéresse aux statistiques, à la science des données, et à la programmation. J'aime manipuler et analyser des données pour répondre à des questionnements et à des probélmatiques.
 
 ## Intérêts
 
+- Statistiques
 - Science des données
 - Programmation R
 - Visualisation
@@ -17,4 +19,3 @@ Court paragraphe de présentation académique ou professionnelle.
 
 - GitHub: <https://github.com/asgag11>
 - Site publié: <https://asgag11.github.io/site_personnel/>
-- Portfolio public ou trace publique, si autorisé: <lien>

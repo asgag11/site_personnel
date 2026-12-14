@@ -6,41 +6,54 @@ embed-resources: true
 ## Réalisation 1: trace du portfolio
 
 Contexte: 
+Dans le cadre de ma formation avec le langage R, j'ai eu à créer plusieurs graphiques pour visualiser des données. Ce graphique 
 
 Production: Création de graphiques
 
-Outils: ggplot
+Outils: R et ggplot
 
-Validation ou vérification:
+Validation ou vérification: 
+La vérification des graphiques consiste à s'assurer que les données représentées correspondent aux données originales, que les échelles sont appropriées et que le type de graphique choisi permet de transmettre correctement l'information.
 
 Ce que cette réalisation démontre:
+Cela démontre ma capacité à choisir le bon type de graphique pour visualiser des données et communiquer des résultats. Cela démontre aussi mes compétences à utiliser R et ggplot.
 
 Limite ou amélioration possible:
+Il serait intéressant d'intégrer des visualisations interactives, notamment avec le package plotly, afin de permettre aux utilisateurs d'explorer davantage les données.
 
 Trace source dans le portfolio:
+plusieurs graphiques sont produits dans le portfolio semaines/semaine_06/exercices_semaine6.R
 
-Lien public, seulement si autorisé:
 
-## Réalisation 2: projet ou module avancé
+## Réalisation 2: projet en intelligence artificielle
 
-Contexte:
+Contexte: 
+
+Dans le cadre de mon cours Introduction à l'apprentissage automatique, j'ai aidé une équipe de chercheurs en sciences politique. Nous avons utilisé des méthodes d'apprentissage automatique afin d'identifier automatiquement les promesses électorales mentionnées dans des paragraphes d'articles de presse. L'objectif était de faciliter le suivi de la couverture médiatique des engagements électoraux.
 
 Production:
+Développement et évaluation d'une approche permettant d'identifier les promesses électorales réellement mentionnées dans un paragraphe.
 
-Outils:
+Outils: R, python, GitHub, modèles de langage Gemma, Ollama et méthodes de traitement automatique du langage naturel.
 
 Validation ou vérification:
 
+Les performances des méthodes ont été évaluées à l'aide de plusieurs métriques, dont la précision, le rappel et le score F1. Le projet s'appuyait également sur un étalon humain constitué de 431 paires paragraphe-promesse annotées manuellement, permettant d'évaluer les prédictions indépendamment des règles de détection initiales.
+
 Ce que cette réalisation démontre:
 
+Cette réalisation démontre ma capacité à appliquer des méthodes d'apprentissage automatique à une problématique concrète, à comparer différentes approches, à évaluer les performances de modèles et à collaborer avec des chercheurs provenant d'une autre discipline.
+
+
 Limite ou amélioration possible:
+Les résultats ont été en partie mitigés, puisque la rareté des mentions de promesses électorales dans les articles de presse et le déséquilibre important entre les classes rendent la classification difficile. Il serait pertinent d'expérimenter avec d'autres modèles, d'améliorer la sélection des promesses candidates et d'étudier différentes stratégies d'entraînement afin de réduire le nombre de faux positifs.
 
-Trace source dans le projet ou le module:
+Trace source dans le projet ou le module: épôt GitHub du projet Polimètre, scripts d'expérimentation et d'évaluation
 
-Lien public, seulement si autorisé:
+
 
 ## Justification technique courte
 
-Expliquer un choix technique important: structure du dépôt, validation, dépendances, rendu Quarto, visualisation, fonction, test ou publication GitHub Pages.
+Dans le cadre du projet Polimètre, un choix technique important a été de diviser le problème d'identification des promesses électorales en deux étapes. La première consiste à sélectionner les promesses les plus susceptibles d'être mentionnées dans un paragraphe à partir de leur similarité sémantique. La deuxième consiste à utiliser un modèle de langage pour déterminer si ces promesses sont réellement mentionnées.
 
-Pour STT-6230, ajouter une dimension plus avancée: comparaison d’approches, validation supplémentaire, analyse de performance, limite méthodologique ou justification d’architecture.
+Cette approche a permis de rendre la deuxième étape plus efficiente. Nous avons d'ailleurs obtenu de très bons résultats à la première étape, alors que les résultats de la deuxième étape étaient plutôt mitigés. 
