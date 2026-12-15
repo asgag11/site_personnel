@@ -4,90 +4,153 @@
     "href": "declaration-ia.html",
     "title": "Déclaration IA",
     "section": "",
-    "text": "Indiquer ici les usages significatifs de l’IA générative qui ont influencé le texte, la structure, le code ou le design du site.\nPour chaque usage significatif:\n\noutil utilisé;\ntâche demandée;\néléments conservés;\nvérifications effectuées;\nmodifications apportées.\n\nSi aucun usage significatif n’a influencé le site, écrire:\n\nAucun usage significatif de l’IA générative n’a influencé le site remis."
+    "text": "Pour toutes les tâches suivantes, l’outil Chat GPT-6.2 a été utilisé\n\nAide à la rédaction de realisations.qmd - éléments conservés : j’ai conservé les idées qu’il m’a données - vérifications effectuées : relecture des sections - modifications apportées : ajout de détails et d’informations. Reformulation de certains passages\n\n\nAide à la rédaction du paragraphe de présentation - éléments conservés : j’ai conservé les idées qu’il m’a données - vérifications effectuées : relecture du paragraphe - modifications apportées : ajout de détails et d’informations. Reformulation de certains passages"
   },
   {
     "objectID": "parcours.html",
     "href": "parcours.html",
     "title": "Parcours et compétences",
     "section": "",
-    "text": "Décrire brièvement le parcours ou les intérêts professionnels."
+    "text": "J’ai commencé mon parcours universitaire en génie électrique, domaine dans lequel j’ai également effectué un stage portant sur un projet de prothèse de main myoélectrique. J’ai beaucoup appris durant cette année en génie électrique, mais je me suis ensuite réorientée vers la statistique et la science des données, puisque ces disciplines correspondaient davantage à mes intérêts.\nAu cours de ma formation en statistique à l’Université Laval, j’ai développé mes compétences en programmation, en analyse et en visualisation de données, en modélisation statistique, en apprentissage automatique ou bien en manipulation de données massives. J’ai également eu l’occasion de participer à plusieurs projets appliqués dans des domaines variés, notamment les sciences politiques ou l’écologie."
   },
   {
     "objectID": "parcours.html#parcours",
     "href": "parcours.html#parcours",
     "title": "Parcours et compétences",
     "section": "",
-    "text": "Décrire brièvement le parcours ou les intérêts professionnels."
+    "text": "J’ai commencé mon parcours universitaire en génie électrique, domaine dans lequel j’ai également effectué un stage portant sur un projet de prothèse de main myoélectrique. J’ai beaucoup appris durant cette année en génie électrique, mais je me suis ensuite réorientée vers la statistique et la science des données, puisque ces disciplines correspondaient davantage à mes intérêts.\nAu cours de ma formation en statistique à l’Université Laval, j’ai développé mes compétences en programmation, en analyse et en visualisation de données, en modélisation statistique, en apprentissage automatique ou bien en manipulation de données massives. J’ai également eu l’occasion de participer à plusieurs projets appliqués dans des domaines variés, notamment les sciences politiques ou l’écologie."
   },
   {
     "objectID": "parcours.html#compétences",
     "href": "parcours.html#compétences",
     "title": "Parcours et compétences",
     "section": "Compétences",
-    "text": "Compétences\n\nR et tidyverse\nQuarto\nGit et GitHub\nVisualisation de données"
+    "text": "Compétences\n\nAnalyses statistiques\nAnalyse des données\nSQL et bases de données avancées\nR et tidyverse\nQuarto\nGit et GitHub\nVisualisation de données"
   },
   {
     "objectID": "parcours.html#expériences-ou-formations",
     "href": "parcours.html#expériences-ou-formations",
     "title": "Parcours et compétences",
     "section": "Expériences ou formations",
-    "text": "Expériences ou formations\nAjouter uniquement les éléments que vous acceptez de rendre publics."
+    "text": "Expériences ou formations\n\nStage de recherche avec le laboratoire à l’université Laval."
   },
   {
     "objectID": "realisations.html",
     "href": "realisations.html",
     "title": "Réalisations",
     "section": "",
-    "text": "Contexte:\nProduction:\nOutils:\nValidation ou vérification:\nCe que cette réalisation démontre:\nLimite ou amélioration possible:\nTrace source dans le portfolio:\nLien public, seulement si autorisé:"
+    "text": "Contexte: Dans le cadre de ma formation avec le langage R, j’ai eu à créer plusieurs graphiques pour visualiser des données.\nProduction: Création de graphiques.\nOutils: R et ggplot.\nValidation ou vérification: La vérification des graphiques consiste à s’assurer que les données représentées correspondent aux données originales, que les échelles sont appropriées et que le type de graphique choisi permet de transmettre correctement l’information.\nCe que cette réalisation démontre: Cela démontre ma capacité à choisir le bon type de graphique pour visualiser des données et communiquer des résultats. Cela démontre aussi mes compétences à utiliser R et ggplot.\nLimite ou amélioration possible: Il serait intéressant d’intégrer des visualisations interactives, notamment avec le package plotly, afin de permettre aux utilisateurs d’explorer davantage les données.\nTrace source dans le portfolio: Consulter le dépôt GitHub\nPlusieurs graphiques sont produits dans le portfolio semaines/semaine_06/exercices_semaine6.R Voici un graphique modélisant la magnitude de séismes selon différentes régions."
   },
   {
     "objectID": "realisations.html#réalisation-1-trace-du-portfolio",
     "href": "realisations.html#réalisation-1-trace-du-portfolio",
     "title": "Réalisations",
     "section": "",
-    "text": "Contexte:\nProduction:\nOutils:\nValidation ou vérification:\nCe que cette réalisation démontre:\nLimite ou amélioration possible:\nTrace source dans le portfolio:\nLien public, seulement si autorisé:"
+    "text": "Contexte: Dans le cadre de ma formation avec le langage R, j’ai eu à créer plusieurs graphiques pour visualiser des données.\nProduction: Création de graphiques.\nOutils: R et ggplot.\nValidation ou vérification: La vérification des graphiques consiste à s’assurer que les données représentées correspondent aux données originales, que les échelles sont appropriées et que le type de graphique choisi permet de transmettre correctement l’information.\nCe que cette réalisation démontre: Cela démontre ma capacité à choisir le bon type de graphique pour visualiser des données et communiquer des résultats. Cela démontre aussi mes compétences à utiliser R et ggplot.\nLimite ou amélioration possible: Il serait intéressant d’intégrer des visualisations interactives, notamment avec le package plotly, afin de permettre aux utilisateurs d’explorer davantage les données.\nTrace source dans le portfolio: Consulter le dépôt GitHub\nPlusieurs graphiques sont produits dans le portfolio semaines/semaine_06/exercices_semaine6.R Voici un graphique modélisant la magnitude de séismes selon différentes régions."
   },
   {
-    "objectID": "realisations.html#réalisation-2-projet-ou-module-avancé",
-    "href": "realisations.html#réalisation-2-projet-ou-module-avancé",
+    "objectID": "realisations.html#réalisation-2-projet-en-intelligence-artificielle",
+    "href": "realisations.html#réalisation-2-projet-en-intelligence-artificielle",
     "title": "Réalisations",
-    "section": "Réalisation 2: projet ou module avancé",
-    "text": "Réalisation 2: projet ou module avancé\nContexte:\nProduction:\nOutils:\nValidation ou vérification:\nCe que cette réalisation démontre:\nLimite ou amélioration possible:\nTrace source dans le projet ou le module:\nLien public, seulement si autorisé:"
+    "section": "Réalisation 2: projet en intelligence artificielle",
+    "text": "Réalisation 2: projet en intelligence artificielle\nContexte:\nDans le cadre de mon cours Introduction à l’apprentissage automatique, j’ai aidé une équipe de chercheurs en sciences politique. Nous avons utilisé des méthodes d’apprentissage automatique afin d’identifier automatiquement les promesses électorales mentionnées dans des paragraphes d’articles de presse. L’objectif était de faciliter le suivi de la couverture médiatique des engagements électoraux.\nProduction: Développement et évaluation d’une approche permettant d’identifier les promesses électorales réellement mentionnées dans un paragraphe.\nOutils: R, python, GitHub, modèles de langage Gemma, Ollama et méthodes de traitement automatique du langage naturel.\nValidation ou vérification:\nLes performances des méthodes ont été évaluées à l’aide de plusieurs métriques, dont la précision, le rappel et le score F1. Le projet s’appuyait également sur un étalon humain constitué de 431 paires paragraphe-promesse annotées manuellement, permettant d’évaluer les prédictions indépendamment des règles de détection initiales.\nCe que cette réalisation démontre:\nCette réalisation démontre ma capacité à appliquer des méthodes d’apprentissage automatique à une problématique concrète, à comparer différentes approches, à évaluer les performances de modèles et à collaborer avec des chercheurs provenant d’une autre discipline.\nLimite ou amélioration possible: Les résultats ont été en partie mitigés, puisque la rareté des mentions de promesses électorales dans les articles de presse et le déséquilibre important entre les classes rendent la classification difficile. Il serait pertinent d’expérimenter avec d’autres modèles, d’améliorer la sélection des promesses candidates et d’étudier différentes stratégies d’entraînement afin de réduire le nombre de faux positifs.\nTrace source dans le projet ou le module: épôt GitHub du projet Polimètre, scripts d’expérimentation et d’évaluation"
   },
   {
     "objectID": "realisations.html#justification-technique-courte",
     "href": "realisations.html#justification-technique-courte",
     "title": "Réalisations",
     "section": "Justification technique courte",
-    "text": "Justification technique courte\nExpliquer un choix technique important: structure du dépôt, validation, dépendances, rendu Quarto, visualisation, fonction, test ou publication GitHub Pages.\nPour STT-6230, ajouter une dimension plus avancée: comparaison d’approches, validation supplémentaire, analyse de performance, limite méthodologique ou justification d’architecture."
+    "text": "Justification technique courte\nDans le cadre de ce projet, un choix technique important a été de comparer un modèle de régression linéaire multiple complet, comprenant douze variables explicatives, à un modèle réduit comprenant six variables. Nous avons utilisé des méthodes de sélection descendante (Backward) et bidirectionnelle (Stepwise), fondées sur le critère AIC. Les deux méthodes ont retenu le même ensemble de variables, dont la fréquence d’utilisation de l’IA."
   },
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Prénom Nom",
+    "title": "Anne-Sophie Gagné",
     "section": "",
-    "text": "Court paragraphe de présentation académique ou professionnelle."
+    "text": "Je suis une étudiante de premier cycle en statistiques et sciences des données à l’Université Laval et je m’intéresse aux statistiques, à la science des données, et à la programmation. J’aime manipuler et analyser des données pour répondre à des questionnements et à des probélmatiques."
   },
   {
     "objectID": "index.html#présentation",
     "href": "index.html#présentation",
-    "title": "Prénom Nom",
+    "title": "Anne-Sophie Gagné",
     "section": "",
-    "text": "Court paragraphe de présentation académique ou professionnelle."
+    "text": "Je suis une étudiante de premier cycle en statistiques et sciences des données à l’Université Laval et je m’intéresse aux statistiques, à la science des données, et à la programmation. J’aime manipuler et analyser des données pour répondre à des questionnements et à des probélmatiques."
   },
   {
     "objectID": "index.html#intérêts",
     "href": "index.html#intérêts",
-    "title": "Prénom Nom",
+    "title": "Anne-Sophie Gagné",
     "section": "Intérêts",
-    "text": "Intérêts\n\nScience des données\nProgrammation R\nVisualisation"
+    "text": "Intérêts\n\nStatistiques\nScience des données\nProgrammation R\nVisualisation"
   },
   {
     "objectID": "index.html#liens",
     "href": "index.html#liens",
-    "title": "Prénom Nom",
+    "title": "Anne-Sophie Gagné",
     "section": "Liens",
-    "text": "Liens\n\nGitHub: https://github.com/identifiant\nSite publié: https://identifiant.github.io/nom-du-depot/\nPortfolio public ou trace publique, si autorisé:"
+    "text": "Liens\n\nGitHub: https://github.com/asgag11\nSite publié: https://asgag11.github.io/site_personnel/"
+  },
+  {
+    "objectID": "index.en.html",
+    "href": "index.en.html",
+    "title": "Anne-Sophie Gagné",
+    "section": "",
+    "text": "I am an undergraduate student in statistics and data science at Université Laval. My interests include statistics, data science, and programming. I enjoy manipulating and analyzing data to answer questions and solve problems."
+  },
+  {
+    "objectID": "index.en.html#about-me",
+    "href": "index.en.html#about-me",
+    "title": "Anne-Sophie Gagné",
+    "section": "",
+    "text": "I am an undergraduate student in statistics and data science at Université Laval. My interests include statistics, data science, and programming. I enjoy manipulating and analyzing data to answer questions and solve problems."
+  },
+  {
+    "objectID": "index.en.html#interests",
+    "href": "index.en.html#interests",
+    "title": "Anne-Sophie Gagné",
+    "section": "Interests",
+    "text": "Interests\n\nStatistics\nData science\nR programming\nData visualization"
+  },
+  {
+    "objectID": "index.en.html#links",
+    "href": "index.en.html#links",
+    "title": "Anne-Sophie Gagné",
+    "section": "Links",
+    "text": "Links\n\nGitHub: https://github.com/asgag11\nPublished website: https://asgag11.github.io/site_personnel/"
+  },
+  {
+    "objectID": "parcours.en.html",
+    "href": "parcours.en.html",
+    "title": "Background and Skills",
+    "section": "",
+    "text": "I began my academic journey in electrical engineering, where I also completed an internship involving a myoelectric prosthetic hand project. I learned a great deal during that year in electrical engineering, but I subsequently switched to statistics and data science, as these disciplines were more closely aligned with my interests.\nThroughout my studies in statistics at Université Laval, I have developed skills in programming, data analysis and visualization, statistical modeling, machine learning, and big data processing. I have also had the opportunity to participate in several applied projects in various fields, including political science and ecology."
+  },
+  {
+    "objectID": "parcours.en.html#academic-background",
+    "href": "parcours.en.html#academic-background",
+    "title": "Background and Skills",
+    "section": "",
+    "text": "I began my academic journey in electrical engineering, where I also completed an internship involving a myoelectric prosthetic hand project. I learned a great deal during that year in electrical engineering, but I subsequently switched to statistics and data science, as these disciplines were more closely aligned with my interests.\nThroughout my studies in statistics at Université Laval, I have developed skills in programming, data analysis and visualization, statistical modeling, machine learning, and big data processing. I have also had the opportunity to participate in several applied projects in various fields, including political science and ecology."
+  },
+  {
+    "objectID": "parcours.en.html#skills",
+    "href": "parcours.en.html#skills",
+    "title": "Background and Skills",
+    "section": "Skills",
+    "text": "Skills\n\nStatistical analysis\nData analysis\nSQL and advanced databases\nR and tidyverse\nQuarto\nGit and GitHub\nData visualization"
+  },
+  {
+    "objectID": "parcours.en.html#experience-and-training",
+    "href": "parcours.en.html#experience-and-training",
+    "title": "Background and Skills",
+    "section": "Experience and Training",
+    "text": "Experience and Training\n\nResearch internship with a laboratory at Université Laval."
+  },
+  {
+    "objectID": "realisations.html#réalisation-2-projet-filé-en-équipe",
+    "href": "realisations.html#réalisation-2-projet-filé-en-équipe",
+    "title": "Réalisations",
+    "section": "Réalisation 2: projet filé en équipe",
+    "text": "Réalisation 2: projet filé en équipe\nContexte:\nDans le cadre d’un projet d’équipe, nous avons étudié la relation entre l’utilisation de l’intelligence artificielle et les performances scolaires à partir de données recueillies auprès de 357 étudiants de l’Université de Manizales, en Colombie. Notre objectif était de déterminer les facteurs associés à la moyenne cumulative des notes (GPA).\nProduction:\nRéalisation d’analyses descriptives, de visualisations, de tests d’hypothèses et d’un modèle de régression linéaire multiple. Les résultats ont été présentés dans un rapport et une présentation réalisés avec Quarto.\nOutils: R, tidyverse, ggplot2, plotly, Quarto et GitHub.\nValidation ou vérification:\nNous avons vérifié les conditions d’application des méthodes statistiques. Nous avons analysé les résultats des tests statistiques. Nous avons également comparé plusieurs modèles de régression à l’aide des critères AIC et BIC et effectué des diagnostics sur les résidus.\nCe que cette réalisation démontre:\nCette réalisation démontre ma capacité à mener un projet en équipe d’analyse statistique, à choisir des méthodes adaptées aux données, à interpréter les résultats avec rigueur et à communiquer des conclusions à l’aide de graphiques et de rapports reproductibles.\nLimite ou amélioration possible:\nPuisqu’il s’agit d’une étude observationnelle réalisée auprès d’étudiants d’une seule université, les associations observées ne permettent pas d’établir de relation de cause à effet ni de généraliser les résultats à l’ensemble des étudiants. De plus, le pouvoir explicatif du modèle de régression demeure modeste.\nTrace source dans le projet ou le module: Consulter le dépôt GitHub\nLes résultats sont présentés dans un rapport d’analyse statistique (rapport.qmd) et une présentation (presentation_IA.qmd).\nVoici par exemple un graphique présentant la moyenne des résultats selon la fréquence d’utilisation de l’IA:"
   }
 ]
