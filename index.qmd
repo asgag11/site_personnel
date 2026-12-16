@@ -6,7 +6,7 @@ embed-resources: true
 ## Présentation
 
 
-Je suis une étudiante de premier cycle en statistiques et sciences des données à l'Université Laval et je m'intéresse aux statistiques, à la science des données, et à la programmation. J'aime manipuler et analyser des données pour répondre à des questionnements et à des probélmatiques.
+Je suis une étudiante de premier cycle en statistiques et sciences des données à l'Université Laval et je m'intéresse aux statistiques, à la science des données, et à la programmation. J'aime manipuler et analyser des données pour répondre à des questionnements et à des problématiques.
 
 ## Intérêts
 

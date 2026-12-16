@@ -3,16 +3,16 @@ title: "Déclaration IA"
 embed-resources: true
 ---
 
-Pour toutes les tâches suivantes, l'outil Chat GPT-6.2 a été utilisé
+Pour toutes les tâches suivantes, l'outil Chat GPT-6.2 a été utilisé.
 
 
-> Aide à la rédaction de realisations.qmd
+## Aide à la rédaction de realisations.qmd
 - éléments conservés : j'ai conservé les idées qu'il m'a données
 - vérifications effectuées : relecture des sections
 - modifications apportées : ajout de détails et d'informations. Reformulation de certains passages
 
 
-> Aide à la rédaction du paragraphe de présentation
+## Aide à la rédaction du paragraphe de présentation
 - éléments conservés : j'ai conservé les idées qu'il m'a données
 - vérifications effectuées : relecture du paragraphe
 - modifications apportées : ajout de détails et d'informations. Reformulation de certains passages

@@ -6,7 +6,7 @@ embed-resources: true
 ## Réalisation 1: trace du portfolio
 
 Contexte: 
-Dans le cadre de ma formation avec le langage R, j'ai eu à créer plusieurs graphiques pour visualiser des données.
+Dans le cadre de ma formation avec le langage R, j'ai fait plusieurs exercices consistant à créer des graphiques pour visualiser des données provenant de différents jeux de données.
 
 Production: Création de graphiques.
 
@@ -23,9 +23,9 @@ Il serait intéressant d'intégrer des visualisations interactives, notamment av
 
 Trace source dans le portfolio:  [Consulter le dépôt GitHub](https://github.com/STT-4230-6230/portfolio-stt4230-asgag11.git)
 
-Plusieurs graphiques sont produits dans le portfolio semaines/semaine_06/exercices_semaine6.R
-Voici un graphique modélisant la magnitude de séismes selon différentes régions.
-![Description du graphique](images/Rplot.png)
+Plusieurs graphiques sont produits dans le portfolio, dans `semaines/semaine_06/exercices_semaine6.R`
+Voici un graphique modélisant la magnitude de séismes selon différentes stations et régions.
+![fig-trace-portfolio](images/Rplot.png)
 
 
 ## Réalisation 2: projet filé en équipe
